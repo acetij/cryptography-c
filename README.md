@@ -1,6 +1,12 @@
 # Cryptography Library in C
 
 Implementation of classic cryptographic algorithms using GMP and OpenSSL.
+**⚠️ Educational Project Notice**
+
+This is a educational implementation of cryptographic algorithms for learning purposes. **This library is NOT intended for production use.** It has not been audited for security vulnerabilities and uses simplified parameters for demonstration.
+
+For production cryptography, use established libraries like OpenSSL, libsodium, or similar audited implementations.
+
 
 ## Features
 
@@ -78,5 +84,6 @@ All demos include verification that decryption correctly recovers the original m
 Johnny K. Aceti
 
 ## License
+
 
 MIT License
