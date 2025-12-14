@@ -1,0 +1,5 @@
+*.o
+dh_demo
+rsa_demo
+elgamal_demo
+.DS_Store
